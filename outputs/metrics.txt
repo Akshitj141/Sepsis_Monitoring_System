@@ -1,0 +1,15 @@
+===== MODEL PERFORMANCE =====
+Threshold Used: 0.25
+Accuracy: 0.9575
+Precision: 0.7778
+Recall (Sensitivity): 0.7568
+F1 Score: 0.7671
+ROC-AUC: 0.9631
+Inference Time per sample: 0.000119 sec
+
+Confusion Matrix:
+[[355   8]
+ [  9  28]]
+
+Per-class Accuracy:
+[0.97796143 0.75675676]
